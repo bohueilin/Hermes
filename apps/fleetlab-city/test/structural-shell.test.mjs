@@ -10,18 +10,18 @@ function add(tag,parent,attrs={},text=''){
 test('City global shell is idempotent; local sections retain their handlers and independent navigation',()=>{
  const restore=installFakeDom();try{
   const h=add('header',document.body,{class:'masthead'});add('a',h,{class:'brand',href:'/#/home'},'FleetLab');
-  const tabs=add('nav',h,{class:'tabs','aria-label':'Explorer sections'}),button=add('button',tabs,{'data-view':'atlas'},'City atlas');
-  let clicks=0;button.addEventListener('click',()=>clicks++);
+  const tabs=add('nav',h,{class:'tabs','aria-label':'Explorer sections'}),link=add('a',tabs,{href:'#atlas','data-view':'atlas'},'City atlas');
+  let clicks=0;link.addEventListener('click',()=>clicks++);
   const main=add('main',document.body),intro=add('section',main,{class:'intro'});add('h1',intro,{},'City');
   decorateShell(document);decorateShell(document);
   assert.equal(h.querySelectorAll('.design-global-nav').length,1);assert.equal(h.querySelectorAll('nav').length,1);
   assert.deepEqual(h.querySelectorAll('.design-global-nav a').map(a=>a.textContent),['Home','Fleet day','Street lab','Explore','About & limits']);
-  assert.equal(tabs.parentNode,main);assert.equal(tabs.previousSibling,intro);button.click();assert.equal(clicks,1);
+  assert.equal(tabs.parentNode,main);assert.equal(tabs.previousSibling,intro);link.click();assert.equal(clicks,1);
   assert.equal(main.getAttribute('tabindex'),'-1','the skip link target can take focus');
   const menu=h.querySelector('.design-shell-menu');menu.click();assert.equal(menu.getAttribute('aria-expanded'),'true');assert.equal(h.querySelector('nav').getAttribute('data-expanded'),'true');
   const date=document.querySelector('footer time');
-  assert.equal(date.getAttribute('datetime'),'2026-11-16');
-  assert.equal(date.textContent,'Date: Nov 16th, 2026');
+  assert.equal(date.getAttribute('datetime'),'2026-12-13');
+  assert.equal(date.textContent,'Date: Dec 13th, 2026');
  }finally{restore();}
 });
 test('sources are a front door with a skip link and SF v1 orientation; download hrefs stay exact',()=>{

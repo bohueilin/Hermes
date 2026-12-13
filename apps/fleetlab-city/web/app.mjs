@@ -21,7 +21,7 @@ function show(view, focus = true) {
   currentView = view; replay?.pause();
   document.body.dataset.view = view;
   for (const e of document.querySelectorAll('.view')) e.hidden = e.id !== `${view}-view`;
-  for (const b of document.querySelectorAll('.tabs button')) { if (b.dataset.view === view) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current'); }
+  for (const b of document.querySelectorAll('.tabs a[data-view]')) { if (b.dataset.view === view) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current'); }
   $('page-title').replaceChildren(...titles[view][0].split('\n').flatMap((line, i) => i ? [element('br'), document.createTextNode(line)] : [document.createTextNode(line)]));
   $('page-description').textContent = titles[view][1];
   if (focus) { $('page-title').focus({ preventScroll: true }); $('page-title').scrollIntoView({block:'start',behavior:'instant'}); }
@@ -93,11 +93,23 @@ async function changeMask(next) {
   } catch (error) { if(atlasGate.current(ticket))notice(`${error.message}. The requested layer is unavailable.`, true); }
 }
 document.querySelector('.brand').addEventListener('click', () => show('welcome'));
+// Keep the section fragment when skipping the navigation.
+document.querySelector('.skip').addEventListener('click', event => {
+  event.preventDefault();
+  $('main').focus({ preventScroll: true });
+  $('main').scrollIntoView({ block: 'start', behavior: 'instant' });
+});
 window.addEventListener('hashchange', () => {
   const view = cityView(location.hash.slice(1));
   if (view !== currentView) show(view, false);
 });
-for (const button of document.querySelectorAll('button[data-view]')) button.addEventListener('click', () => show(button.dataset.view));
+for (const link of document.querySelectorAll('a[data-view]')) {
+  link.addEventListener('click', event => {
+    if (event.defaultPrevented || event.button !== 0 || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+    event.preventDefault();
+    show(link.dataset.view);
+  });
+}
 $('coverage-details').addEventListener('click', () => show('limits'));
 for (const b of document.querySelectorAll('[data-mask]')) b.addEventListener('click', () => changeMask(b.dataset.mask));
 $('fit-map').onclick=()=>map?.fit();
@@ -105,7 +117,10 @@ $('flat-toggle').onclick=()=>{map?.useFlat();$('flat-toggle').textContent='Flat 
 $('atlas-arm').onchange=()=>map?.setSites(catalog.sites.filter(s=>$('atlas-arm').value==='candidate'||s.id==='A'));
 $('export-spec').addEventListener('click', async () => { try { const selected=catalog.studies?.find(s=>s.id===$('study-select').value); const data = await readData(selected?.protocol_file??'data/scenario.json'); const url = URL.createObjectURL(new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' })); const a = element('a'); a.href = url; a.download = 'fleetlab-sf-depots-v1.json'; a.click(); setTimeout(() => URL.revokeObjectURL(url), 1000); } catch (e) { notice(e.message, true); } });
 mountVehicleConcepts($('vehicle-concepts'));
-show(cityView(location.hash.slice(1)), false);
+// Native links preserve a choice made while the module graph was loading.
+// Only move focus if it is still on the link that requested this section.
+const initialView = cityView(location.hash.slice(1));
+show(initialView, document.activeElement?.matches('a[data-view]') && document.activeElement.dataset.view === initialView);
 try {
   const response = await fetch('./data/catalog.json', { cache: 'no-cache' });
   if (!response.ok) throw new Error('City catalogue is unavailable');
