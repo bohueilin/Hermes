@@ -118,9 +118,14 @@ $('atlas-arm').onchange=()=>map?.setSites(catalog.sites.filter(s=>$('atlas-arm')
 $('export-spec').addEventListener('click', async () => { try { const selected=catalog.studies?.find(s=>s.id===$('study-select').value); const data = await readData(selected?.protocol_file??'data/scenario.json'); const url = URL.createObjectURL(new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' })); const a = element('a'); a.href = url; a.download = 'fleetlab-sf-depots-v1.json'; a.click(); setTimeout(() => URL.revokeObjectURL(url), 1000); } catch (e) { notice(e.message, true); } });
 mountVehicleConcepts($('vehicle-concepts'));
 // Native links preserve a choice made while the module graph was loading.
-// Only move focus if it is still on the link that requested this section.
 const initialView = cityView(location.hash.slice(1));
-show(initialView, document.activeElement?.matches('a[data-view]') && document.activeElement.dataset.view === initialView);
+const active = document.activeElement;
+const onLink = active?.matches('a[data-view]') && active.dataset.view === initialView;
+// WebKit can leave focus on main after a tap far down the welcome panel.
+// Respect cold links, restored scroll positions and focus moved to another control.
+const offscreenTap = initialView !== 'welcome' && navigator.userActivation?.hasBeenActive &&
+  (active === $('main') || active === document.body) && $('page-title').getBoundingClientRect().bottom <= 0;
+show(initialView, onLink || offscreenTap);
 try {
   const response = await fetch('./data/catalog.json', { cache: 'no-cache' });
   if (!response.ok) throw new Error('City catalogue is unavailable');

@@ -52,6 +52,8 @@ test('City preserves the first section choice before its module starts',{skip:ch
       await page.send('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[point]});
       await page.send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});
       const early=await page.evaluate('window.firstClick');
+      // WebKit may leave focus on main when a tapped link targets a fragment.
+      if(view==='compare')await page.evaluate("document.querySelector('main').focus({preventScroll:true})");
       await page.send('Fetch.continueRequest',{requestId});
       const state=await page.evaluate('('+function(){
         return new Promise(resolve=>{
@@ -66,6 +68,11 @@ test('City preserves the first section choice before its module starts',{skip:ch
       }+')()');
       assert.equal(early.hit,view,'touch reached intended navigation control');
       assert.equal(early.hash,'#'+view,'first tap must work even before app.mjs loads');
+      const heading=await page.evaluate(`(() => {
+        const box = document.getElementById('page-title').getBoundingClientRect();
+        return box.top >= -1 && box.bottom <= innerHeight;
+      })()`);
+      assert.ok(heading,'the destination heading is visible even if the tapped link did not take focus');
       const skip=await page.evaluate('('+async function(){
         document.querySelector('.skip').click();
         await new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)));

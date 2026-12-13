@@ -5,7 +5,9 @@
 An early tap on City atlas or Read the recorded result used to disappear while
 the browser waited for the application module. The viewer now uses native links
 for section changes. When the module starts it reads the selected fragment.
-The loaded application keeps its existing heading focus and replay behavior.
+On WebKit an early tap can leave the heading above the screen. The viewer
+now reveals it while respecting a later focus choice. The district road
+selector uses block layout so long option names stay within a narrow panel.
 
 ## Provenance
 
@@ -15,19 +17,19 @@ identifier differs from the original manifest and inventory digests below.
 
 | Digest | November 8 | December 13 |
 |---|---|---|
-| Original manifest | `621e32ee90385fc73a026b42ea2afff1f6e4fb89e09b0b2efb061c9a37ffad7a` | `153d709333e3b5eb7c69f920e2534ad715b4b144484b8c2a1696597c656f2320` |
-| Original inventory | `1d76e6af7628fe030db02de2817907f63cb4f3ada4ef00d2871b983d44c4ef63` | `acda2c7e2129a9cdfef3927d4cda9316e7ef24686bd52719f91b99bd7c1a9da4` |
+| Original manifest | `621e32ee90385fc73a026b42ea2afff1f6e4fb89e09b0b2efb061c9a37ffad7a` | `da65b726d85cf1e1770cdfba595979e4a79019afb0143e6f8ee2cc83e6591ecc` |
+| Original inventory | `1d76e6af7628fe030db02de2817907f63cb4f3ada4ef00d2871b983d44c4ef63` | `c360f55a72e620bd5f75d5add9a15b7baade6e9a5dd04c8d327a4966ff9227d8` |
 
 | File | Previous bytes | New bytes | New SHA-256 |
 |---|---:|---:|---|
-| `app.mjs` | 17,506 | 18,230 | `6ef7b7f98aa1d630c487400801509fa6d77aa24958277192c6d6af2e96d39936` |
-| `app.mjs.gz` | 6,330 | 6,587 | `63425b43e03316dcc5e5c91c1e74a82919d0e278e430b42827dff601003bfa69` |
+| `app.mjs` | 17,506 | 18,562 | `edc12ae87593353e9914a9471b9a098f3201f34dd9831a931af4971ad830c78e` |
+| `app.mjs.gz` | 6,330 | 6,751 | `216b747ed5eb67d408238ef3570574d58dc09a689e71af8f071426f75da91ef3` |
 | `index.html` | 34,000 | 34,103 | `4cfbca9b972c26d46eb6fa0a3b6a77191103860de7262a93d585a31079a0eab2` |
 | `index.html.gz` | 11,257 | 11,283 | `7441460eda653efbb27d0d95d513e1a0fa57da03969b2f4a48fe0fc0dbbe131a` |
-| `style.css` | 45,711 | 45,734 | `5f2b2b03f7e9a4f9998911cdf66fc305993470112e716996109dd1c8acd9e157` |
-| `style.css.gz` | 10,470 | 10,506 | `de82e0624a8de79a0a75e6d659c3e79e6829d2a6efac3baffa0a953a98fff8ad` |
+| `style.css` | 45,711 | 45,742 | `3255732d24de2037f2f9687ac2afbbacfe25b743174e54c2aec808fbfefb57a4` |
+| `style.css.gz` | 10,470 | 10,510 | `7e432e14b6247410a0f26d54b00acefe5b2b50626afc44224b7347f58cc9a264` |
 
-The six viewer files and their updated manifest add 1,169 bytes overall.
+The six viewer files and their updated manifest add 1,677 bytes overall.
 Two independent derivations produced identical inventories. All 4,939
 remaining files match, including all 4,888 data files. No simulation
 runs, source data, qualification decisions or study results changed.
