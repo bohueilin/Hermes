@@ -300,6 +300,12 @@ Four small items wait for the next City base refresh. The first three come from 
 
 The committed browser test `city-first-navigation-browser.test.mjs` serves no catalogue, so it does not cover a choice made during a successful catalogue load, Back and Forward, or a cold deep link. The 144-case matrix above exercises held taps and steps back in history, but it is not part of CI.
 
+### Lint fix after the record (December 22)
+
+The record commit `cfdba6b` was pushed and opened as pull request 41 on the owner's typed message. CI run 51161702581 on it: the FleetLab Node job passed; the Python job failed at the lint step, so pytest did not run in CI. CI installed ruff 0.17.8 (`pyproject.toml` allows any 0.x from 0.11), which reports F402 at `src/hermes/agents/tools.py:584`: the loop variable `field` shadows the `field` imported from `dataclasses`. The file was last changed in August and this branch had not touched it; ruff 0.16.2 on the build machine does not report it.
+
+The owner approved a rename in that protected file on December 22. The loop variable is now `key` (three lines, no behaviour change). Checks run on the changed tree: ruff 0.16.2 and ruff 0.17.8 both "All checks passed!"; pytest `-m "not metadrive"` with the package resolved from this checkout: 1,674 passed, 1 skipped, 55 deselected; the boundary test and `test_agent_tools.py` together: 77 passed, 1 skipped. The staged site is unaffected: nothing under `src/hermes/` ships, and the stage stays bound to `229ed33`.
+
 ### Not done at this record
 
 - No push, pull request, merge, preview upload or production upload.
