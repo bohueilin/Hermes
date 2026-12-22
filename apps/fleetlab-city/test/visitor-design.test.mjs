@@ -54,7 +54,7 @@ test('City tiles delegate to the existing section controls without adding run st
  const restore=installFakeDom();try{
   const welcome=document.createElement('section');welcome.id='welcome-view';document.body.appendChild(welcome);
   const tabs=document.createElement('nav');tabs.className='tabs';document.body.appendChild(tabs);
-  let selected=null;for(const name of ['atlas','compare','replay','models']){const b=document.createElement('button');b.setAttribute('data-view',name);b.addEventListener('click',()=>selected=name);tabs.appendChild(b);}
+  let selected=null;for(const name of ['atlas','compare','replay','models']){const b=document.createElement('a');b.setAttribute('href','#'+name);b.setAttribute('data-view',name);b.addEventListener('click',()=>selected=name);tabs.appendChild(b);}
   decorateVisitors(document);decorateVisitors(document);
   assert.equal(document.querySelectorAll('.visitor-city-card').length,4);
   for(const card of document.querySelectorAll('.visitor-city-card')){card.click();assert.equal(selected,card.getAttribute('data-city-section'));}

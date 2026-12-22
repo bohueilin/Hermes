@@ -581,14 +581,14 @@ def get_metrics(
                         )
                     )
                 else:
-                    for field in ("availability", "reason"):
+                    for key in ("availability", "reason"):
                         citations.append(
                             _citation(
                                 run_id,
                                 bundle,
                                 "metrics.json",
-                                f"{spec.json_pointer}/{field}",
-                                stored[field],
+                                f"{spec.json_pointer}/{key}",
+                                stored[key],
                             )
                         )
             else:

@@ -184,7 +184,7 @@ if(welcome&&!doc.getElementById('visitor-city-path')){
    ['models','Model lab','What changes when I change an assumption?','T-19-model-lab.webp'],
   ].map(([view,title,question,file])=>{
    const b=el('button',{type:'button',class:'visitor-city-card','data-city-section':view},[art(file),el('span',{class:'visitor-city-label'},title+' →'),el('span',{class:'visitor-city-question'},question)]);
-   b.addEventListener('click',()=>doc.querySelector(`.tabs button[data-view="${view}"]`)?.click());return b;
+   b.addEventListener('click',()=>doc.querySelector(`.tabs [href][data-view="${view}"]`)?.click());return b;
   })),el('p',{class:'visitor-illustration-note'},'Concept illustrations · Recorded studies use synthetic operations and fictional depots. Map qualification remains open.'),
  ]);
  const comparison=welcome.querySelector('.learning-insight');

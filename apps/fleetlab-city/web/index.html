@@ -13,37 +13,37 @@
 <header class="masthead">
   <a class="brand" href="/#/overview" aria-label="FleetLab overview"><span class="brand-mark" aria-hidden="true">f<span>·</span></span><span>FleetLab<small>BY HERMES</small></span></a>
   <nav class="tabs" aria-label="Explorer sections">
-    <button data-view="welcome" aria-current="page">Start here</button>
-    <button data-view="atlas"><span>01</span> City atlas</button>
-    <button data-view="compare"><span>02</span> Decision notebook</button>
-    <button data-view="replay"><span>03</span> Replay studio</button>
-    <button data-view="models"><span>04</span> Model lab</button>
-    <button data-view="limits">Scope &amp; sources</button>
+    <a href="#welcome" data-view="welcome" aria-current="page">Start here</a>
+    <a href="#atlas" data-view="atlas"><span>01</span> City atlas</a>
+    <a href="#compare" data-view="compare"><span>02</span> Decision notebook</a>
+    <a href="#replay" data-view="replay"><span>03</span> Replay studio</a>
+    <a href="#models" data-view="models"><span>04</span> Model lab</a>
+    <a href="#limits" data-view="limits">Scope &amp; sources</a>
   </nav>
 </header>
 <div class="site-return"><a href="/#/overview">← Back to FleetLab</a><span>City Explorer / San Francisco</span><a href="/#/catalog">Learning catalog ↗</a></div>
-<main id="main">
+<main id="main" tabindex="-1">
   <section class="intro">
     <div><p class="eyebrow"><span class="dot"></span> CITY EXPLORER <span class="divider">/</span> SAN FRANCISCO</p>
     <h1 id="page-title" tabindex="-1">Better questions.<br>Better fleet decisions.</h1>
     <p class="lede" id="page-description">A simulation notebook for curious builders and operators.<br>Explore San Francisco, compare recorded depot experiments, and follow the evidence.</p></div>
-    <aside class="question-card"><span class="card-kicker">THE FIRST QUESTION</span><h2>One depot.<br>Or two?</h2><p>Same fleet. Same total charging and turnaround capacity. Different locations.</p><button class="text-button" data-view="compare">Open the experiment <span aria-hidden="true">↗</span></button></aside>
+    <aside class="question-card"><span class="card-kicker">THE FIRST QUESTION</span><h2>One depot.<br>Or two?</h2><p>Same fleet. Same total charging and turnaround capacity. Different locations.</p><a href="#compare" class="text-button" data-view="compare">Open the experiment <span aria-hidden="true">↗</span></a></aside>
   </section>
   <p class="trust-legend">Synthetic learning results · simulation only · not real-world safety evidence. Internal consistency is checked when a recording loads; producer authenticity is not established, authorization is not evaluated, and no vehicle or policy deployment permission is granted.</p>
   <div class="context-strip"><span><i class="small-dot"></i> Synthetic simulation</span><span>100 generic EVs</span><span>07:00–15:00 · 8 hours</span><span>Fictional depots</span><span class="review-tag">Research preview</span></div>
   <p class="recorded-notice"><strong>Recorded SF experiments.</strong> Study, repeat, depot and vehicle controls select precomputed results; they do not launch a new city run. Model lab has separate interactive teaching examples.</p>
-  <p class="qualification-definition"><strong>Map qualification: open.</strong> Checking that the routing map represents its sources and declared scope, including independent human review of road restrictions and district gaps. <button class="text-button" data-view="limits">Read the qualification ledger →</button></p>
+  <p class="qualification-definition"><strong>Map qualification: open.</strong> Checking that the routing map represents its sources and declared scope, including independent human review of road restrictions and district gaps. <a href="#limits" class="text-button" data-view="limits">Read the qualification ledger →</a></p>
   <div id="load-state" class="notice" role="status">Loading the recorded city snapshot…</div>
   <section id="welcome-view" class="view">
     <div class="section-heading"><div><p class="eyebrow">AN OPEN NOTEBOOK FOR FLEET QUESTIONS</p><h2>From a city-scale question to one vehicle’s day.</h2></div><span class="chip">Your first visit · about 3 minutes</span></div>
     <div class="learning-path">
-      <button data-view="atlas"><span class="lesson-number">01</span><span class="lesson-title">Explore the city.</span><span class="lesson-copy">What is on the map—and what can the routing model actually use?</span><span class="lesson-outcome">Learn to distinguish coverage from qualification ↗</span></button>
-      <button data-view="compare"><span class="lesson-number">02</span><span class="lesson-title">Compare one decision.</span><span class="lesson-copy">Would two depot locations help when total resources stay the same?</span><span class="lesson-outcome">Compare recorded studies and their trade-offs ↗</span></button>
-      <button data-view="replay"><span class="lesson-number">03</span><span class="lesson-title">Follow the working day.</span><span class="lesson-copy">Where did one EV spend its time, energy and empty miles?</span><span class="lesson-outcome">Trace the fleet result back to trips and queues ↗</span></button>
+      <a href="#atlas" data-view="atlas"><span class="lesson-number">01</span><span class="lesson-title">Explore the city.</span><span class="lesson-copy">What is on the map—and what can the routing model actually use?</span><span class="lesson-outcome">Learn to distinguish coverage from qualification ↗</span></a>
+      <a href="#compare" data-view="compare"><span class="lesson-number">02</span><span class="lesson-title">Compare one decision.</span><span class="lesson-copy">Would two depot locations help when total resources stay the same?</span><span class="lesson-outcome">Compare recorded studies and their trade-offs ↗</span></a>
+      <a href="#replay" data-view="replay"><span class="lesson-number">03</span><span class="lesson-title">Follow the working day.</span><span class="lesson-copy">Where did one EV spend its time, energy and empty miles?</span><span class="lesson-outcome">Trace the fleet result back to trips and queues ↗</span></a>
     </div>
-    <article class="learning-insight"><div><p class="eyebrow">THE TAKEAWAY TO INVESTIGATE</p><h2>Closer depots can shorten empty travel.<br>Local queues can still hold the fleet back.</h2><p>This recorded experiment splits the same charging and turnaround capacity across two fictional sites. Look at completed service, waiting and empty distance together before deciding what to test next.</p><button class="primary" data-view="compare">Read the recorded result →</button></div><div class="capacity-art" aria-label="One depot with 8 ports compared with two depots with 4 ports each"><div><b>A</b><span>8 ports · 200 kW</span></div><span class="capacity-equals">same total<br>resources</span><div class="capacity-pair"><div><b>A</b><span>4 ports<br>100 kW</span></div><div><b>B</b><span>4 ports<br>100 kW</span></div></div></div></article>
+    <article class="learning-insight"><div><p class="eyebrow">THE TAKEAWAY TO INVESTIGATE</p><h2>Closer depots can shorten empty travel.<br>Local queues can still hold the fleet back.</h2><p>This recorded experiment splits the same charging and turnaround capacity across two fictional sites. Look at completed service, waiting and empty distance together before deciding what to test next.</p><a href="#compare" class="primary" data-view="compare">Read the recorded result →</a></div><div class="capacity-art" aria-label="One depot with 8 ports compared with two depots with 4 ports each"><div><b>A</b><span>8 ports · 200 kW</span></div><span class="capacity-equals">same total<br>resources</span><div class="capacity-pair"><div><b>A</b><span>4 ports<br>100 kW</span></div><div><b>B</b><span>4 ports<br>100 kW</span></div></div></div></article>
     <div id="vehicle-concepts"></div>
-    <p><button class="primary" data-view="models">Try the vehicle & depot model lab →</button></p>
+    <p><a href="#models" class="primary" data-view="models">Try the vehicle & depot model lab →</a></p>
     <div class="panel fidelity-panel"><p class="eyebrow">CHOOSE THE MODEL FOR THE QUESTION</p><h3>More realism should answer a specific question.</h3><div class="fidelity-grid"><article><h4>Fleet operations</h4><p>Use this resource model for trips, energy and depot queues. Calibrate demand and service times before operational predictions.</p><span class="chip">Available here</span></article><article><h4>Traffic & curb maneuvers</h4><p>Consider SUMO for interacting traffic, or MetaDrive for driving scenarios. Each needs a qualified map and a validated adapter.</p><span class="chip">Future validation track</span></article><article><h4>Physical interactions</h4><p>Consider MuJoCo for contact and actuators. A world-model scene can help explore a scenario; rendered realism alone cannot validate its outcome.</p><span class="chip">Separate research track</span></article></div></div>
   </section>
   <section id="models-view" class="view" hidden>
@@ -69,7 +69,7 @@
         <dl class="coverage-list" id="coverage-list"></dl>
         <div class="warm-note"><span aria-hidden="true">◒</span><div><strong>Coverage is a separate question.</strong><p id="coverage-summary">The map separates sourced geography, supported routing and the experiment’s active area.</p></div></div>
         <button class="secondary full" id="coverage-details">Read coverage & limitations <span aria-hidden="true">↗</span></button>
-        <div class="source-mini"><span class="eyebrow">READY TO EXPLORE?</span><p>Open the notebook to inspect the depot comparison, then pick a vehicle to follow.</p><button class="text-button" data-view="compare">Go to the decision notebook →</button></div>
+        <div class="source-mini"><span class="eyebrow">READY TO EXPLORE?</span><p>Open the notebook to inspect the depot comparison, then pick a vehicle to follow.</p><a href="#compare" class="text-button" data-view="compare">Go to the decision notebook →</a></div>
       </aside>
     </div>
     <section id="qualification-progress" class="panel" aria-label="San Francisco completion progress"><p>Loading SF review status…</p></section>
@@ -101,7 +101,7 @@
       <p id="fleet-context" class="small" role="status">Loading the complete fleet…</p>
       <div id="fleet-metrics" class="trip-metrics"></div>
       <div id="fleet-charts" class="fleet-charts"></div>
-      <div class="fleet-next"><p>Read the fleet pattern first, then use a vehicle below to trace how it happened. One repeat describes one synthetic day; compare the full study and its declared sensitivity checks before drawing a broader lesson.</p><button class="secondary" data-view="compare">Compare the full study →</button></div>
+      <div class="fleet-next"><p>Read the fleet pattern first, then use a vehicle below to trace how it happened. One repeat describes one synthetic day; compare the full study and its declared sensitivity checks before drawing a broader lesson.</p><a href="#compare" class="secondary" data-view="compare">Compare the full study →</a></div>
     </section>
     <div class="vehicle-picker"><div class="panel-heading"><div><p class="eyebrow">CHOOSE A STORY TO INSPECT</p><h3>Start with a useful example.</h3></div><details class="all-vehicles"><summary>Browse all 100 EVs</summary><label>Vehicle ID<select id="vehicle-select" aria-label="Vehicle ID"></select></label><p class="small">Same selection rules in both configurations. Suggested vehicles can differ; keep an ID selected to compare that vehicle across layouts.</p></details></div><div id="featured-vehicles" class="featured-vehicles" role="group" aria-label="Suggested vehicle stories"></div><p id="selection-note" class="small muted"></p></div>
     <div class="replay-grid"><div class="panel replay-stage">
@@ -127,11 +127,11 @@
         <article><h4>A sampled view of the shift</h4><p>Positions are recorded every 15 seconds and held until the next sample. The event clock can advance before the displayed pose changes. Gaps stop playback.</p></article>
         <article><h4>The boundary of the evidence</h4><p>No interacting traffic model, sensor telemetry, hard-braking events, collision physics or physical curb maneuvers. A queue is a modeled resource wait; it is not evidence of road congestion or driving safety.</p></article>
       </div>
-      <button class="secondary" data-view="limits">Read model limits & source evidence →</button>
+      <a href="#limits" class="secondary" data-view="limits">Read model limits & source evidence →</a>
     </section>
   </section>
   <section id="limits-view" class="view" hidden>
-    <div class="section-heading"><div><p class="eyebrow">METHOD / PROVENANCE / LIMITS</p><h2>Know what you’re looking at.</h2></div><button class="secondary" data-view="atlas">Back to the atlas</button></div>
+    <div class="section-heading"><div><p class="eyebrow">METHOD / PROVENANCE / LIMITS</p><h2>Know what you’re looking at.</h2></div><a href="#atlas" class="secondary" data-view="atlas">Back to the atlas</a></div>
     <div class="panel"><p class="eyebrow">NEXT MILESTONE / SAN FRANCISCO ACCEPTANCE</p><h3>Make the evidence easier to inspect.</h3><p>Source and map review, physical-device accessibility checks and visitor comprehension remain open. Publishing this learning site does not complete those checks.</p><p>The unfinished power-and-location study, calibrated vehicle classes and physical curb or depot maneuvers are deferred to separate future work. Their earlier results and limitations remain visible. Other cities follow an explicit San Francisco acceptance decision.</p></div>
     <div class="two-panels"><article class="panel"><span class="eyebrow">SOURCED GEOGRAPHY</span><h3>A road-network pack, with a record of its gaps.</h3><p>OpenStreetMap road geometry and restrictions, municipal relation 111968, and DataSF’s 2022 supervisor districts. Every captured source road is classified; geometry is not proof of current driving access.</p><dl id="source-facts" class="coverage-list"></dl></article><article class="panel lavender"><span class="eyebrow">ASSUMED OPERATIONS</span><h3>One declared operational model.</h3><p>100 generic vehicles; synthetic arrivals; nearest-feasible dispatch; fictional depots; finite ports, power and turnaround slots; linear energy. Free-flow class speeds are assumptions, not posted limits.</p><p>No endogenous traffic, live telemetry, buildings, terrain, sensors, learned driving policy or physical validation.</p><p>SUMO traffic audition is separate; its city controller and restriction mapping are not qualified.</p></article></div>
     <div class="panel"><h3>Method correction · 29 Sep 2026</h3><p>The original lower-energy case records two no_reachable_depot violations per arm, not reserve_breach. Its lower-demand sensitivity is one seed (−1.5 pp), not a general outcome. Nominal capacity_kwh = 60 is unused metadata: the engine does not read it. Replay shows recorded kWh and the 48 kWh charging target; 30 kWh is the initial value in the evaluation studies. Historical scientific records are unchanged.</p></div>
