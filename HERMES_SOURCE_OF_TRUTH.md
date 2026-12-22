@@ -1,6 +1,6 @@
 # Hermes — Source of Truth
 
-## FleetLab: where we are now (read this first), 2026-11-16
+## FleetLab: where we are now (read this first), 2026-12-22
 
 This block is the single entry point for anyone continuing FleetLab: the owner, Codex, Muse, Argon, or a new Claude or Codex session. It summarises the current state and how work is done. The dated sections below it are the release records, newest first. They hold the detail and the evidence trail, and they win where this summary is shorter.
 
@@ -12,11 +12,12 @@ FleetLab is the public teaching website https://fleetlab.pages.dev about the ope
 |---|---|
 | Live site | The owner released source `3343775e62d45bd5aa0554a3036e1439412e0b65` to Pages production `9616e773` on November 16. [Stable manifest](https://fleetlab.pages.dev/publication.json) · [Immutable manifest](https://9616e773.fleetlab.pages.dev/publication.json) |
 | Rollback | Previous whole-site deployment `7762e5d6`, source `3bdb5045e845e75678b4548c3ff8c2a7cf15e2d8`. The owner operates rollback. It remains unrehearsed. |
-| `main` | [PR #39](https://github.com/bohueilin/Hermes/pull/39) merged at `2621a3d8fb450d1c728ff93dc38837104fa584aa` with the tested product tree. Both PR checks and both merge CI jobs passed, the latter on [attempt two](https://github.com/bohueilin/Hermes/actions/runs/44027668083/attempts/2). |
+| `main` | [PR #40](https://github.com/bohueilin/Hermes/pull/40) merged the release records on November 17 at `bc9cc1777fd25ce9f6b2bda3ffa520b37a126216`. Both [PR checks](https://github.com/bohueilin/Hermes/actions/runs/44139158514) and both [merge CI jobs](https://github.com/bohueilin/Hermes/actions/runs/44142676021) passed. Only this file and the compact record differ from the released product. |
 | Release branch | `feat/fleetlab-audit-batch-20261116`, functional commit `41878d69e454509daf432c5aca323098d98d17de`, released product `3343775e62d45bd5aa0554a3036e1439412e0b65`. |
-| Public release record | The [compact record](docs/releases/fleetlab-current.json) prepared for this release binds the production receipt for `3343775`. At product merge `2621a3d`, the published record still targets `3bdb504`. |
+| Next release (staged, not published) | Branch `codex/fleetlab-city-first-tap`, product commit `229ed3302dc1a569c8d228f2739cedd4c884159c`: the City Explorer first-tap fix, the December 22 footer date and the owner-approved City base digests and byte pins. Its stage passed the stage check 20/20 on December 22. At the time of this record nothing was pushed, uploaded or published. Details are in the December 22 section. |
+| Public release record | The [compact record](docs/releases/fleetlab-current.json) on `main` binds the production receipt for `3343775`. Its November 17 smoke check matched 128/128 paths. |
 | Live verification | Both hosts matched 10,186/10,186 served files, 100/100 header checks and 128/128 smoke paths each. All 132 production browser cells showed the November 16 footer. The offline edition is 2,589,391 B, SHA-256 `29884bcf37d2bf625e481d1cabc1471590f1130eef7b2980f40107fb680e873d`. |
-| Daily readback | At production verification, the 09:00 local `fleetlab-daily-readback` task still expects previous source `3bdb5045e845e75678b4548c3ff8c2a7cf15e2d8`. Its last recorded manual check for that source matched 10,186/10,186. The independent November 17 production checks below exercised `3343775`. A scheduled-target update and its own verification remain outstanding. |
+| Daily readback | The 09:00 Pacific `fleetlab-daily-readback` check switched to `3343775` on November 17 after that day’s scheduled run. The manual check of the updated command matched 10,186/10,186 paths at 09:41:53 PST (exit 0). The saved log holds receipts for November 17 and 18 and for every day from November 28 to December 21 except December 15. Each matched 10,186/10,186 except December 14, which matched 10,185/10,186: one City replay data file answered HTTP 500 with an empty body. The six daily runs after it matched in full. There are no receipts for November 19 to 27 or December 15, and none for December 22 when this record was written. |
 
 ### 2. What the site is
 
@@ -40,7 +41,22 @@ FleetLab is the public teaching website https://fleetlab.pages.dev about the ope
 | 11-11 | `00d834f` | The fixes wave: the standing website date rule and "Date: Nov 11th, 2026", repeated Limits in Fleet day, the hero shimmer retired, defect (c) D6, and three accessibility fixes. Details in §6 and the November 11 section |
 | 11-11 (evening) | `43d4153` | The numbers and WebKit wave: every count names its population (F01 to F04) and Street lab's comparison adds up, WebKit stops fetching hidden routes' images, an accessibility batch, a source offer that no longer varies with the commit, and the City Python suite in CI (PR #31). Details in §6 and the November 11 (evening) section |
 | 11-15 | `3bdb504` | UC-03 explains all 43 executions and identifies the 20 paired seeds used for the verdict and interval. The website footer carries the November 15 release date. |
-| 11-16 | `3343775` | Twelve approved teaching, readout and navigation changes across the studio, Network Flows, Depot Readiness and City Explorer. All 132 production footer checks showed the November 16 release date. |
+| 11-16 | `3343775` | Twelve approved teaching, readout and navigation changes across the studio, Network Flows, Depot Readiness and City Explorer. All 132 production footer checks showed the November 16 release date. [PR #39](https://github.com/bohueilin/Hermes/pull/39) merged the product tree at `2621a3d8fb450d1c728ff93dc38837104fa584aa`. |
+| 11-17 | (no release) | PR #40 added the release records. Daily monitoring switched to the November 16 inventory. |
+| 12-01 to 12-13 | (no release) | A December 12 review checked the 12 saved daily receipts for December 1–12 against the release inventory. Each matched all 10,186 served paths by expected HTTP status, length and SHA-256. The December 13 result is in §1. Each receipt describes a single check. |
+| 12-14 to 12-21 | (no release) | Daily checks continued. §1 records the one failed request on December 14. |
+| 12-22 | `229ed33` (staged, not published at this record) | City Explorer keeps a tap made while its viewer is still loading: the 17 section controls are links. The viewer also brings the heading into view when an early tap would leave it off screen (a case found in WebKit), and the Atlas district selector fits narrow panels. New City base; footer date December 22. Details in the December 22 section. |
+
+**Teaching package measurements**
+
+On December 12 the Step A suite on `main` passed 8/8 on Node 22.23.4. It measured 3,582,973 B of raw source and tools, 445,387 B of integration source and 2,628,990 B of legacy-owned hosted text.
+
+| Build and measurement date | Compressed offer (B) | Extracted offer (B) | Package metadata (B) |
+|---|---:|---:|---:|
+| Development, December 12 at `bc9cc17` | 1,174,843 | 4,166,507 | 44,296 |
+| Release, November 16 at `3343775` | 1,174,902 | 4,166,566 | 44,355 |
+
+The release identity adds 59 B each to the extracted offer and metadata. Measure compressed size separately. The November 16 release section records the staged digest and final route sizes.
 
 **What the performance waves changed** (Chrome 157; 1280×900 and 320×700 with Slow 4G and 4× CPU):
 - **Layout shift at mount:** 0.0000 on every studio route, Readiness and Dispatch, and 0.0001 on Rebalancing (desktop), from up to 1.03. City Explorer is unchanged (0.039 desktop, 0.266 mobile).
@@ -67,7 +83,7 @@ FleetLab is the public teaching website https://fleetlab.pages.dev about the ope
 
 ### 5. How to change the site safely
 
-1. **Branch from `main` after a fetch**, in a new worktree under `…/Hermes-worktrees/<purpose>`. The local release bench `…/Hermes-worktrees/fleetlab-workbench` (also reached as `…/Hermes-fleetlab`) holds, in its ignored `build/fleetlab-city/`, the pinned Node 22.23.4 toolchain, the City venv (CPython 3.11.15) and the local-only stage inputs. Preserve it. The four stage inputs under it are `delivery-order-20261013/preserved-legacy`, `validation/integration/baseline-readback.json`, `city-base-refresh-20261108b/base` and `source-offer-v8-temporal-final`. The November 2 section describes the rest of the environment.
+1. **Branch from `main` after a fetch**, in a new worktree under `…/Hermes-worktrees/<purpose>`. The local release bench `…/Hermes-worktrees/fleetlab-workbench` (also reached as `…/Hermes-fleetlab`) holds, in its ignored `build/fleetlab-city/`, the pinned Node 22.23.4 toolchain, the City venv (CPython 3.11.15) and the local-only stage inputs. Preserve it. The four stage inputs under it are `delivery-order-20261013/preserved-legacy`, `validation/integration/baseline-readback.json`, `city-base-refresh-20261108b/base` and `source-offer-v8-temporal-final`. From product commit `229ed33` the City base input is `city-base-refresh-20261213/base`, the December 13 refresh that carries the first-tap viewer; `city-base-refresh-20261108b/base` stays as the base it derives from. The November 2 section describes the rest of the environment.
 2. **Know the cost class before proposing** (November 8 section, "What a proposal costs"):
    - a same-length swap needs only the gates;
    - hosted CSS or copy needs a ceiling authorization;
@@ -93,6 +109,7 @@ FleetLab is the public teaching website https://fleetlab.pages.dev about the ope
    - Stage check 20 / 20 and stage packaging 17 / 17.
    - City Python 375 (City venv).
    - With `FLEETLAB_REQUIRE_CHROME=1`: City Node 349 / 349, Playground 2,978 / 2,987 (8 skipped, 1 todo) and traffic 14 / 14.
+   - At `229ed33` (2026-12-22) the same gates gave: stage check 20 / 20, City Python 375, City Node 357 / 357, Playground 2,990 / 2,999 (8 skipped, 1 todo) and traffic 14 / 14.
    - Run the suites without other heavy work alongside: on 2026-11-11 one City Node test, normally about 40 ms, hit its 60 s timeout while browser checks ran in parallel, and passed when the suite was re-run alone.
    - `ruff check .` and pytest in the `hermes-dev` env with `PYTHONPATH=src`.
    - For a change to hosted bytes, also build a stage from the branch head with `build-release.py` and run `stage-check.mjs --mode after` before asking for a merge. CI never builds a stage.
@@ -112,7 +129,7 @@ FleetLab is the public teaching website https://fleetlab.pages.dev about the ope
    - The agent then runs the full readback and the header check on both hosts, writes the receipt and the compact public record with `record-release.mjs`, and updates this file.
    - Finally, `main` is reconciled through a pull request. The November 2 section gives the full path; the November 16 section records the latest release.
 
-### 6. Open before new design work (refreshed 2026-11-11)
+### 6. Open before new design work (status reviewed 2026-12-22)
 
 The 2026-11-10 fixes wave (branch `claude/fleetlab-fixes-20261110`, live since 2026-11-11 as `00d834f`) settled most items. Its report is kept privately with the release evidence.
 
@@ -148,7 +165,10 @@ The 2026-11-10 fixes wave (branch `claude/fleetlab-fixes-20261110`, live since 2
 **Still open (owner decisions):**
 - **Branch protection on `main`.** Requiring the CI checks before a merge is a repository setting for the owner; the command is in the wave's report.
 - **A stage build in CI.** CI still never builds a stage; the stage check runs locally before each merge request.
-- **Transport failures in the daily readback.** `readback.py` counts a request that gets no HTTP response as a mismatch, without a retry, so a network blip reads as FAIL (2026-11-12). Retrying such a request once before failing would separate a blip from a changed file; it is a change to a tracked tool and needs the owner's approval.
+- **Transport failures in the daily readback.** `readback.py` counts a request that gets no HTTP response as a mismatch, without a retry, so a network blip reads as FAIL (2026-11-12). Retrying such a request once before failing would separate a blip from a changed file; it is a change to a tracked tool and needs the owner's approval. On 2026-12-14 a different failure read the same way: one file answered HTTP 500 with an empty body, and the next day's receipt is missing.
+- **The human check.** The owner's device check of production (a physical phone, Safari, a screen reader) and the sessions with five first-time readers are planned and not run. The November 16 phone check covered the preview only. The private study materials name the November 16 release; after the December 22 release their release identity, footer date and answer numbers need a re-check before the first session.
+- **Rollback rehearsal.** Never run (§1).
+- **City viewer residuals.** The December 22 section lists four small items that wait for the next City base refresh.
 
 **Accepted as is:**
 - Mobile `/#/catalog` LCP 10.06 s live, above its 7.8 s target (owner, 2026-11-10). No JavaScript tile-holding and no new artwork.
@@ -161,15 +181,20 @@ The 2026-11-10 fixes wave (branch `claude/fleetlab-fixes-20261110`, live since 2
 - City Explorer's client-side redirect costs 0.26 to 0.96 s.
 - City Explorer's own mount shift (its masthead) is unchanged.
 
-**Browser and device coverage (2026-11-10):**
+**Historical browser coverage on November 10**
 - **Chrome 157:** every check.
 - **WebKit 26.6 and Firefox 155,** through the Playwright builds already on the owner's Mac, on 8 pages at 1280 and 320 px. Checked: the decoration, the hold release, the Pause control's layout and the image deferral. No site errors. Firefox logs Google Analytics cookies rejected for the `pages.dev` domain. WebKit reports some setup cards on Readiness as `visibility: hidden` through `getComputedStyle`, yet draws them normally (checked by screenshot).
-- **Never tested:** real Safari (it needs "Allow remote automation", an owner setting), screen readers, and a physical phone on this candidate.
+
+**Coverage since November 10**
+
+- On November 16 the owner checked the preview on a physical phone. The production checks used Chrome, Firefox and WebKit at desktop and narrow viewport widths. The November 16 section records the accepted 1 px WebKit overflow at 320 px.
+- The December 12 review of `3343775` completed 10/10 ordinary journeys in headless Chrome 158 at 320 and 1280 px. With the viewer module deliberately delayed at 390 px, the **City atlas** and **Read the recorded result** controls each lost the first tap. Both controls worked after loading. This probe does not estimate how often visitors encounter the issue. The December 22 candidate fixes it.
+- Production checks on a physical phone, in Safari and with a screen reader remain unverified.
 
 ### 7. Before you start new design or implementation work
 
-1. Read this block, then the November 16 release section, the November 15 UC-03 history, the two November 11 sections, the November 10 and the November 8 sections (the design state, the tokens, how a design review runs and what a proposal costs), then the October 26 rules.
-2. Confirm the live commit: `https://fleetlab.pages.dev/publication.json`. If it is not `3343775e62d45bd5aa0554a3036e1439412e0b65`, a newer release has happened and this block is out of date.
+1. Read this block, then the December 22 section, the November 16 release section, the November 15 UC-03 history, the two November 11 sections, the November 10 and the November 8 sections (the design state, the tokens, how a design review runs and what a proposal costs), then the October 26 rules.
+2. Confirm the live commit: `https://fleetlab.pages.dev/publication.json`. If it is not `3343775e62d45bd5aa0554a3036e1439412e0b65`, a newer release has happened and this block is out of date. If it is `229ed3302dc1a569c8d228f2739cedd4c884159c`, the December 22 candidate has been published and §1 and §3 are due their update.
 3. Write the proposal with its cost class and the bytes it will move. The owner approves it item by item before anything is built.
 4. Build on a new branch from `main` and run the gates. For hosted bytes, also build the stage and run the stage check. Then ask the owner for the push, the pull request and the merge, each naming the branch and commit.
 5. After any release, update this block's §1 and §3, add a dated release section below it, and keep the older sections as records.
@@ -191,6 +216,103 @@ You are continuing FleetLab, the public teaching website https://fleetlab.pages.
 
 The owner's task follows.
 ```
+
+## December 22, 2026 — City Explorer first-tap fix, candidate `229ed33` (staged, not published)
+
+### Start here
+
+Production still serves `3343775e62d45bd5aa0554a3036e1439412e0b65` as deployment `9616e773`. This section records a release candidate that was built, staged and checked on the owner's Mac on December 22. At the time of this record nothing was pushed, uploaded or published, and this section reports no live result.
+
+| Item | Value |
+|---|---|
+| Branch | `codex/fleetlab-city-first-tap`, on `main` at `bc9cc17` |
+| The fix | `4e39244` and `1902ccb`, built by Codex on December 13 |
+| Footer date | `c982f30`: "Date: Dec 22nd, 2026" in `hosted/brand.mjs` and `hosted/integration.mjs`, and the assertion in `test/structural-shell.test.mjs`. Both hosted files keep their length. |
+| Product commit | `229ed3302dc1a569c8d228f2739cedd4c884159c`: the owner-approved City base digests and byte pins. The stage binds this commit. |
+| City base | Refreshed for the viewer change: [refresh record](docs/FLEETLAB_CITY_BASE_REFRESH_2026-12-13.md) |
+| Staged City generation | `city-explorer/releases/aeef436e8fec49d8`. The live one is `c4960112802f623c`. |
+
+### What changes for a visitor
+
+- **The defect.** While City Explorer's viewer module was still loading, a first tap on a section control was lost. The controls were buttons, and a button does nothing until the module attaches its handler. The December 12 review reproduced the loss at 390 px with the module delayed, on **City atlas** and **Read the recorded result** (§6).
+- **The fix.** The 17 section controls are now links to real fragments such as `#atlas` and `#compare`. A tap before startup changes the address, and the viewer opens that section when it starts. The hosted cards and the hosted style rule select those links. The viewer also brings the heading into view when an early tap would leave it off screen, a case found in WebKit, and the Atlas district selector fits the narrow panel.
+- **Nothing else moves.** The recorded study results and their data files are unchanged, as is every other route. Two smaller changes come with the fix: once the viewer has started, the skip link keeps the current section instead of resetting it, and the section controls behave as links, so a modified click opens a new tab and Space no longer activates them. The footer date is the only other visible change.
+- **Saved links to the old generation.** The City address carries the generation's name. After this release a saved link that names the live generation `c4960112802f623c` lands on the site's 404 page, which says a saved release link may have been retired and links back to City Explorer. This is the designed behaviour whenever the City base changes. A link to `/city-explorer/` with a fragment keeps working, because the switch module carries the fragment to the current generation.
+- **The first ten minutes.** Pages and City files carry `Cache-Control: public, max-age=600`, as on the live site; the hash-named teaching source download is the one exception and is cached for a year. For up to ten minutes after the switch, a browser that cached the old City entry page can be sent to the old generation, which the new deployment no longer holds, and it lands on the 404 page. Reloading that address does not help, because it names the old generation. Opening City Explorer again from the 404 page's link works once the cached entry page has expired. This comes from reading the staged files; it was not run in a browser.
+
+### Owner approval and pins
+
+On December 22 the owner approved the new City base digests and the exact measured byte values, with 0 B spare. The December 22 build measured the same pinned values as Codex's December 13 measurement. The whole site is 1,677 B larger than that day's forecast, which counted the viewer change in one City generation instead of two.
+
+| Pin | Before | After |
+|---|---|---|
+| City base `release.json` SHA-256 (`deploy/approved-inputs.json`) | `621e32ee90385fc73a026b42ea2afff1f6e4fb89e09b0b2efb061c9a37ffad7a` | `da65b726d85cf1e1770cdfba595979e4a79019afb0143e6f8ee2cc83e6591ecc` |
+| City base inventory SHA-256 (`test/stage-check.mjs`) | `1d76e6af7628fe030db02de2817907f63cb4f3ada4ef00d2871b983d44c4ef63` | `c360f55a72e620bd5f75d5add9a15b7baade6e9a5dd04c8d327a4966ff9227d8` |
+| Release source offer, compressed | 1,174,902 B | 1,174,908 B |
+| Non-City total | 16,464,086 B | 16,464,092 B |
+| Development source offer, compressed (`stepa-baselines.test.mjs`) | 1,174,843 B | 1,174,849 B |
+
+The non-City total grows by the same 6 B as the source offer it contains. No other bound, pin or digest moved. The offline edition is unchanged at 2,589,391 B, SHA-256 `29884bcf37d2bf625e481d1cabc1471590f1130eef7b2980f40107fb680e873d`.
+
+### The stage
+
+- **Build.** Built on December 22 from the clean product commit with `build-release.py` on the pinned Node 22.23.4 and Python 3.11.15, from the refreshed City base and the unchanged legacy, readback and City source-offer inputs.
+- **Stage check.** `stage-check.mjs --mode after` passed 20/20. The compressed source offer is 1,174,908 B against a limit of 1,174,908, the non-City total is 16,464,092 B against 16,464,092, and the emitted text is 3,654,018 B against 3,654,018.
+- **Size and identity.** 10,187 files and 1,629,844,321 B. `publication.json` binds `229ed3302dc1a569c8d228f2739cedd4c884159c`. The integration manifest's SHA-256 is `f2ae42223010064596c8810946fefe3468578f4fe36eeed2902a40e0459bd786`.
+- **Difference from the live release.** The new release record was compared with the live one, 10,186 served paths each. Three names change with every build and were matched by role first: the two City generation folders (current `c4960112802f623c` to `aeef436e8fec49d8`, rollback `d71826cf1aa949ea` to `ccb7276397542cc9`) and the hash-named source offer. With those matched, the City switch module is replaced under the new generation's name and 28 files differ in content:
+  - in each of the two staged City generations, `app.mjs`, `index.html` and `style.css`, their `.gz` copies and `release.json` (14 files). Every other City file, including all data files, keeps its SHA-256;
+  - the hosted `brand.css`, `brand.mjs`, `integration.mjs` and `visitor.mjs`, each at its old length, and `city-explorer/index.html`;
+  - the commit-bound records: `publication.json`, `downloads/teaching-package.json`, the source offer and six route `release.json` files.
+- **Growth.** 3,364 B in all: 3,358 B in City Explorer and 6 B in the source offer. The viewer ships in both staged generations: 1,681 B in the current one and 1,677 B in the rollback one. No bound covers the whole-site total.
+- **Upload guard.** The upload wrapper's own stage guard ran against the stage without network or credentials. It accepted both permitted upload commands, passed its preflight, and matched every stage byte to the reviewed manifest and to the commit. Its output is kept privately with the release evidence.
+
+### Checks at `229ed33` on December 22
+
+| Check | Result |
+|---|---|
+| ruff | All checks passed |
+| Hermes doctor | 18 PASS, 1 NOT_AVAILABLE |
+| pytest without MetaDrive, local fixtures in place | 1,675 passed, 55 deselected |
+| City Python | 375 tests, OK |
+| Traffic Node | 14/14 |
+| City Node | 357/357, none skipped. The focused lock group also ran alone: 66/66. |
+| Playground Node | 2,999 tests: 2,990 passed, 0 failed, 8 skipped (the opt-in performance tests), 1 TODO |
+| Playground Node with `FLEET_PLAYGROUND_PERF=1` | 3,309 tests: 3,308 passed, 0 failed, 0 skipped, 1 TODO |
+| Stage check, after mode | 20/20 |
+| City browser matrix | 24/24 cells, 144/144 cases |
+
+**Browser matrix.** Headless Chrome 159.0.8154.113, Firefox 155.0 and WebKit 26.6 (Playwright builds) ran against the staged site on loopback at 320, 390, 768 and 1280 px, in standard and reduced motion. The run counted 408 link fragments, 396 link activations, 96 card activations, 48 taps held until the viewer started, 72 steps back in history, 24 modified clicks with 24 new tabs, 24 Atlas sequences and 144 footer-date checks. None failed. The matrix script is kept privately with the release evidence.
+
+**Looked at directly.** In a desktop browser on the staged site, City Explorer, Home, Network Flows and Depot Readiness each showed "Date: Dec 22nd, 2026". On City Explorer the **City atlas** card opened `#atlas` and moved focus to the heading, with no horizontal overflow at 1,024 px.
+
+**Codex's December 13 checks at `1902ccb`,** before the date and pin commits, were not repeated: the offline edition 6/6, a wider smoke run with 62/66 strict checks, direct City entry 6/6, Capacity focus 24/24, and the keyboard pass (plain Tab reached the chapter button in 16/24; WebKit Option+Tab 8/8). Its smoke exceptions were three redirect cases whose cancelled requests completed on the destination, and the WebKit regional replay at 321 px in a 320 px viewport, as recorded on November 16. Codex's performance-enabled Playground run that day had two failures: the 6 B source-offer overrun that the new pins settle, and one response block at 8.10 ms against an 8 ms limit. That unchanged test file then passed 21/21 in each of three separate runs.
+
+### Independent review
+
+Three read-only reviews on December 22 covered the fix, the City base with the pin patch, and the plan. Each returned "sound with residuals" and none found a blocker. Two raised the December 13 footer date as a major point, which `c982f30` fixes. The plan review also noted that the private reader-study materials must be re-keyed to this release (§6). The City base review hashed both base trees itself: 4,939 of 4,946 files are identical, including all 4,888 data files. The seven others are the three viewer files, their `.gz` copies and `release.json`. The three viewer files equal the committed source byte for byte, and both new digests were recomputed.
+
+Four small items wait for the next City base refresh. The first three come from reading the code and were not run:
+
+1. **Browsers without `navigator.userActivation`** (roughly Safari before 16.4 and Firefox before 120): a cold deep link or a reload moves focus to the heading and scrolls. The right section still shows.
+2. **The skip link, used before the viewer starts,** drops a deep link or an early choice and lands on Welcome. Back, or one tap on a section, recovers it. At `bc9cc17` the skip link reset the section at any time, so this is not a regression.
+3. **Startup can move focus** off a section link that a keyboard user had only tabbed to.
+4. **The base ships an older `view-model.mjs` than the repository.** The source handles the singular "trip"; the shipped file always prints "trips". The file is byte-identical to the November 8 base, because this refresh replaced three files only.
+
+The committed browser test `city-first-navigation-browser.test.mjs` serves no catalogue, so it does not cover a choice made during a successful catalogue load, Back and Forward, or a cold deep link. The 144-case matrix above exercises held taps and steps back in history, but it is not part of CI.
+
+### Not done at this record
+
+- No push, pull request, merge, preview upload or production upload.
+- No check on a physical phone, in Safari or with a screen reader.
+- The wider smoke run and the offline-edition run were not repeated on December 22. The offline edition's bytes are unchanged.
+- The sessions with first-time readers have not run.
+
+### Next
+
+1. The owner names the branch and commit for the push and the pull request, uploads the stage to the preview alias, and checks it on a phone.
+2. The agent reads back the preview: every served file and the headers.
+3. Once the pull request's checks pass and the preview reads back clean, the owner uploads the same stage to production on December 22, typing the 12-character prefix `229ed3302dc1`. If the day changes first, the footer date changes and the stage is rebuilt (§5 item 9).
+4. The agent reads back both hosts, writes the receipt and the compact record, updates §1 and §3, and points the daily check at the new release record.
 
 ## November 16, 2026 — FleetLab teaching batch, production `9616e773`
 
