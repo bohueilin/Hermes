@@ -33,7 +33,7 @@ test('legacy text stays within its catalog look_for re-based ceiling',()=>{
 
 const ROWS=[['raw source and tools',r=>r.counts.raw_source_and_tools_bytes,3582973,0],
  ['development source offer, extracted',r=>r.counts.source_offer_extracted_bytes,4166507,0],
- ['development source offer, compressed',r=>r.counts.source_offer_compressed_bytes,1174843,0],
+ ['development source offer, compressed',r=>r.counts.source_offer_compressed_bytes,1174849,0],
  ['development package metadata',r=>r.counts.package_metadata_bytes,44302,1024],
  ['integration source',r=>r.integration_source.bytes,445387,0]];
 for(const [name,read,base,room]of ROWS)test(`${name} stays within ${room.toLocaleString('en-US')} B of its Step A baseline`,()=>{

@@ -1,8 +1,8 @@
 {
   "schema": "fleetlab.approved-city-inputs/1.0.0",
   "base_release": {
-    "sha256": "621e32ee90385fc73a026b42ea2afff1f6e4fb89e09b0b2efb061c9a37ffad7a",
-    "provenance": "docs/FLEETLAB_CITY_BASE_REFRESH_2026-11-08.md"
+    "sha256": "da65b726d85cf1e1770cdfba595979e4a79019afb0143e6f8ee2cc83e6591ecc",
+    "provenance": "docs/FLEETLAB_CITY_BASE_REFRESH_2026-12-13.md"
   },
   "source_offer_manifest": {
     "sha256": "71872c6f571c644dbc2fbfee4bb308e3ed2f7406c7a54ecb3f70ab0e2e4fc817",
