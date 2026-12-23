@@ -4,7 +4,7 @@
   "sf_qualification": "HOLD",
   "authenticity": "NOT_AUTHENTICATED",
   "operational_deployment_permission": "NONE",
-  "source_commit": "3343775e62d45bd5aa0554a3036e1439412e0b65",
+  "source_commit": "229ed3302dc1a569c8d228f2739cedd4c884159c",
   "current": {
     "compatibility": {
       "metrics": "fleetlab.city-metrics/1.0.0",
@@ -12,8 +12,8 @@
       "run": "fleetlab.city-run/1.0.0",
       "viewer": "1.1.0"
     },
-    "path": "city-explorer/releases/c4960112802f623c",
-    "release_sha256": "c4960112802f623c8530782247a97d530b4ed25975f28e9d99b0de1a2bab31f3"
+    "path": "city-explorer/releases/aeef436e8fec49d8",
+    "release_sha256": "aeef436e8fec49d858459d432aa80e6163e8bc2aeac57066ddf11d259c7d7eac"
   },
   "rollback": {
     "compatibility": {
@@ -23,9 +23,9 @@
       "viewer": "1.1.0"
     },
     "manual_restore": "Point the stable switch module at this staged release; verify catalog and replay with the candidate headers before any later publication.",
-    "path": "city-explorer/releases/d71826cf1aa949ea",
+    "path": "city-explorer/releases/ccb7276397542cc9",
     "rehearsal": "NOT_RUN",
-    "release_sha256": "d71826cf1aa949ea23c376ee511a1e4283638ac0c3859698ccc7d836c12ab090",
+    "release_sha256": "ccb7276397542cc9e5ea89552fa5885cf55ec094b7d1c165ad359ddb3ad48b9a",
     "retention_after_publication_days": 30,
     "status": "COMPATIBLE_STAGED",
     "unit": "viewer + compatible manifest + city pack + run/metric schema"
@@ -33,9 +33,9 @@
   "server_side": "none",
   "server_side_scope": "VERIFIED_LOCAL_STAGE_ONLY",
   "publication": "PUBLIC_BYTES_OBSERVED",
-  "integration_manifest_sha256": "00aa881de70a0f3811631700934e0de949eeed3ae2e354bc37e537dff7288d34",
+  "integration_manifest_sha256": "f2ae42223010064596c8810946fefe3468578f4fe36eeed2902a40e0459bd786",
   "file_count": 10187,
-  "total_bytes": 1629840957,
+  "total_bytes": 1629844321,
   "files": {
     "404.html": {
       "bytes": 1609,
@@ -48,27 +48,27 @@
     },
     "brand.css": {
       "bytes": 19020,
-      "sha256": "86e5371374dd22d2f094c1d2dc74a395501a56299775453bd77a9ae057fea2a0"
+      "sha256": "ae97ba5123c8e5f24691fbad7b26a47035335245d5fd4ba1a961c1e3f9498d00"
     },
     "brand.mjs": {
       "bytes": 40530,
-      "sha256": "2377e697687c2d7a95c6ed55f7fa3c62884bf9f6fbf2ea9ede58d443a8ab406a"
+      "sha256": "280b4636d085578eaaf5988b4ee04bc31e1a9fcbe48f495a59bda4882f36d46d"
     },
-    "city-explorer/releases/c4960112802f623c/data/catalog.json": {
+    "city-explorer/releases/aeef436e8fec49d8/data/catalog.json": {
       "bytes": 341154,
       "sha256": "e3fad7fcab8b04ff34a56fc5ddd90e82abc4e15172bc91595a62c34bcb2bbae1"
     },
-    "city-explorer/releases/c4960112802f623c/data/model-lessons.json": {
+    "city-explorer/releases/aeef436e8fec49d8/data/model-lessons.json": {
       "bytes": 31982,
       "sha256": "1552e6f4099a3f459f7d1671b280b98d8c1bff0ad997a87fad40134e5f77171b"
     },
-    "city-explorer/releases/c4960112802f623c/index.html": {
-      "bytes": 36082,
-      "sha256": "f7bba516b67ec165a23f451b7f71f68c8c4f213c6704870f19d9ceac0462b749"
+    "city-explorer/releases/aeef436e8fec49d8/index.html": {
+      "bytes": 36185,
+      "sha256": "f45b21f9183dfbac6182a2b011a9b0db6a6dc7b6eb3e81c819202111f77c68f8"
     },
-    "city-explorer/releases/d71826cf1aa949ea/index.html": {
-      "bytes": 34000,
-      "sha256": "5e973076e662bb673b35207bb51432730d7c8cb14b1efea020da17ae5f86ed37"
+    "city-explorer/releases/ccb7276397542cc9/index.html": {
+      "bytes": 34103,
+      "sha256": "4cfbca9b972c26d46eb6fa0a3b6a77191103860de7262a93d585a31079a0eab2"
     },
     "city-explorer/releases/index.html": {
       "bytes": 521,
@@ -84,7 +84,7 @@
     },
     "depot-readiness/release.json": {
       "bytes": 15830,
-      "sha256": "83e7653937bfc637e380a1f9b67d57de58b7a541e163713ed4f1c3c3edc22100"
+      "sha256": "0e81f588496a08a4fee57a680a965f79e4f64a21c55a38bb34dc85c04dd82fa4"
     },
     "depot-readiness/visual.css": {
       "bytes": 8172,
@@ -112,7 +112,7 @@
     },
     "downloads/teaching-package.json": {
       "bytes": 44355,
-      "sha256": "7ceff55ee07769c4ad98d7f232fb6f92b8ae098eee2497ba716f26499aa45f06"
+      "sha256": "8aab0a3167d0840f2171a2a85641230a1e5c49f9fc16dfb0f9277283a226b92c"
     },
     "enhancement-media.css": {
       "bytes": 3057,
@@ -160,7 +160,7 @@
     },
     "integration.mjs": {
       "bytes": 11177,
-      "sha256": "d180047b3af8569855035af9656a8ca529ab3f0d12be862800b4f7dacfcdddc4"
+      "sha256": "54a3958034bd26f9857d89262b90479d79d8027d8fa7509c300a91d00d1fd0eb"
     },
     "network-flows/capacity/index.html": {
       "bytes": 2160,
@@ -168,7 +168,7 @@
     },
     "network-flows/capacity/release.json": {
       "bytes": 16589,
-      "sha256": "a976e18dbf0387afd3ad7ad98db4174107ae8b03b659c3a80f6c3ed1515bd870"
+      "sha256": "8c60c612b9fee6a409dcd4d9b543c40561831f045dcba3a74cf4a6504ccb84cd"
     },
     "network-flows/capacity/visual.css": {
       "bytes": 14892,
@@ -184,7 +184,7 @@
     },
     "network-flows/delivery-order/release.json": {
       "bytes": 8099,
-      "sha256": "d6a4a3d6ae10dd337b4e3b700623a5b43023c802555c0b4bdee4ed282c7c2e66"
+      "sha256": "052cc5ecc32413092784320a375623c525f0b0fca94fbac58105ddeae9869033"
     },
     "network-flows/delivery-order/visual.css": {
       "bytes": 12933,
@@ -200,7 +200,7 @@
     },
     "network-flows/dispatch/release.json": {
       "bytes": 12657,
-      "sha256": "f9fa96961e16b8e8541a3579275d8aaa2478b39bcb774d076cab206fca1ff3b6"
+      "sha256": "8f295f87ea0df5100511e46982e3d6b39d5f9a61213011f631c84747abfc7907"
     },
     "network-flows/dispatch/visual.css": {
       "bytes": 5396,
@@ -232,7 +232,7 @@
     },
     "network-flows/rebalancing/release.json": {
       "bytes": 17949,
-      "sha256": "1160112c02a81690e41886c119657b6172981d2c5e3e5ca0fc9a2c990e21c993"
+      "sha256": "f77f6ad3648441b900d7e5e0ba1a8d8098d5cba7c45bface00a9565613118f6d"
     },
     "network-flows/rebalancing/visual.css": {
       "bytes": 16273,
@@ -248,19 +248,19 @@
     },
     "network-flows/software-delivery/release.json": {
       "bytes": 6857,
-      "sha256": "e28bcc5de836f9da1c2af244958349436234fea0fba28b2e533d8efed1bbfb3d"
+      "sha256": "c33daef04431d0839557f707dc290f28256c6582a47688167499f5f2be7a445b"
     },
     "network-flows/software-delivery/visual.css": {
       "bytes": 18435,
       "sha256": "d72419d7b7b9660a778ca853905b69b76d63c38490101a3be16bb4075aad4d13"
     },
-    "network-flows/sources/48a315336d4d2fd8793173c9dc899638952cafcde192527a2892405073a23c70.json.gz": {
-      "bytes": 1174902,
-      "sha256": "48a315336d4d2fd8793173c9dc899638952cafcde192527a2892405073a23c70"
+    "network-flows/sources/ab3f0be626e6a2174faf3893b5506f07005f6ffd3591fc52e35d75f2c9971a16.json.gz": {
+      "bytes": 1174908,
+      "sha256": "ab3f0be626e6a2174faf3893b5506f07005f6ffd3591fc52e35d75f2c9971a16"
     },
     "publication.json": {
       "bytes": 1800,
-      "sha256": "8a0b40359d7c65dad2194c3fd116fd3eebbd646c2aa86433e6542f7e09ee5361"
+      "sha256": "aa9147d019923d8cbe4339549ef761b03f5fb80fb5174b7e2d09a93b343d6304"
     },
     "site-media/apple-touch-icon.png": {
       "bytes": 21051,
@@ -548,81 +548,60 @@
     },
     "visitor.mjs": {
       "bytes": 32317,
-      "sha256": "0d40038957202cd9fcd29f5c67da71ac4896d855fc98d7ee3a6766b3bb674d95"
+      "sha256": "5f1ec3be0c3e16b34f905b7577ef4dd50b1ee2354aef3741167720787e12dec7"
     }
   },
-  "verified_at_utc": "2026-11-17T08:28:27.524Z",
+  "verified_at_utc": "2026-12-23T01:15:10.770Z",
   "verification": {
     "served_files": 10186,
     "matched_files": 10186,
     "header_checks": 100,
     "headers_pass": true,
-    "captured_at_utc": "2026-11-17T08:22:55.835044+00:00",
-    "headers_captured_at_utc": "2026-11-17T07:54:36.296893+00:00",
-    "full_readback_sha256": "1e2f0c565a60aadbad8a27200571d3ccf633f9554dbb06b0c51ddf114e10d473",
-    "production_headers_sha256": "208d664f1f3068db87f1a2caf72b1628c866957530664993bed05ab415b7bf70",
-    "stable_smoke_sha256": "db10dbd295e6078a3903077f4038dddba9b33bfc3f0666921397dba2a3d73268",
-    "immutable_smoke_sha256": "c542c53c5f9cf9e9cd6c53050526bb96a08e22f4efcc2139a2f3d5998a5d3066",
-    "immutable_matched_files": 10186,
-    "immutable_total_files": 10186,
-    "immutable_captured_at_utc": "2026-11-17T08:10:44.878742+00:00",
-    "immutable_full_readback_sha256": "b695535bcb20bd293f203b3fcf46673e480b2a6cb173cd5e4623eeaaf0f4c59c",
-    "immutable_header_checks": 100,
-    "immutable_headers_matched": 100,
-    "immutable_headers_sha256": "cd970abadc0b6d48b47c938478fa199220f64c22822a73205f93e0382712901d",
-    "immutable_scope": "FULL_BYTE_READBACK_AND_FULL_HEADER_CHECK of the immutable production host.",
-    "full_generated_receipt_sha256": "29b08c03ce65e3f5cb3ec237a1645cc06d83bbd6effe545248b7747e47715772",
-    "preview_full_readback_sha256": "7569c40169c4b1f7768c2a53e92777e4dd16953ed619ddfba8c5a43f51d0e3d3",
-    "preview_headers_sha256": "eee92598d2114f1940df6ba6bf3869e3d8582655aa70099575a8504add92609b",
+    "captured_at_utc": "2026-12-23T01:14:54.428838+00:00",
+    "headers_captured_at_utc": "2026-12-23T01:12:23.420368+00:00",
+    "full_readback_sha256": "55d001c299f7c3d6f10816a8168a72e7e7bb0676e211346bfa0dae7364ee9963",
+    "production_headers_sha256": "b0390b679c9d86ea70eb66e428ba4a3123ad4a5467891e4fc8351f39ed899636",
+    "full_generated_receipt_sha256": "16e0cd291fcae915dadd5a60f777029255c74f5abea1ad7b36fc8a3047592e9a",
+    "immutable_scope": "NOT_PERFORMED: the production deployment prefix was not supplied for this record.",
+    "preview_full_readback_sha256": "547f5d701c138effdba74c429626f17c557d9976ec15fdb92a1e2efa6b1ca806",
+    "preview_headers_sha256": "44f610a387b8b9701a645b8065a220086e36009ee3ef251455739ad01971f347",
     "production_browser_check": {
-      "scope": "Eleven hosted surfaces in three browser engines at 320 and 1280 pixels on each production host. Additional UC-03, Atlas, keyboard focus and offline file exercises.",
-      "result": "Strict routes passed 63/66 on stable and 61/66 on immutable. With documented controls each passed 65/66, plus one owner-accepted baseline WebKit width excursion. All 132 footer checks showed November 16. Six offline runs on each host made no HTTP requests. Sixteen UC-03 runs reconciled 0 through 43 and selected median seed 1015.",
-      "observations": {
-        "stable": {
-          "uc03_sha256": "14ad695795081abbd6b90da5b025df75905de3d7f158021df439d84fd2d0449f",
-          "atlas_sha256": "dcb4940d85c4c630b1b3171ec45e37c4bcd6e653ce405032095a53fdfa69731a",
-          "browser_summary_sha256": "9f4853748389fab920d25c3629274dd4967a850b99f7e97374da5f9fe1c06bf7"
-        },
-        "immutable": {
-          "uc03_sha256": "914164f9753c688fd42edbca871139d400364212549017facb1c753ec4f6f646",
-          "atlas_sha256": "dcb4940d85c4c630b1b3171ec45e37c4bcd6e653ce405032095a53fdfa69731a",
-          "browser_summary_sha256": "bc828af9fd74d132225987ff5b4e1eb5f464a3585a857f541e6765e1ba64038b"
-        }
-      }
+      "scope": "Home and City Explorer on the stable host in one desktop browser.",
+      "result": "Both showed the December 22 footer date. The City atlas link opened its section after loading. No console errors. The three-engine matrix ran on the byte-identical stage, not on production."
     }
   },
   "meaning": "Byte consistency and supplied hosting observations; not independent authenticity, provider configuration, operational authority or permission to deploy.",
   "stable_url": "https://fleetlab.pages.dev",
-  "source_tree": "c85171d3769fecead2ce235b62f746661c59a105",
-  "source_branch": "feat/fleetlab-audit-batch-20261116",
-  "source_pull_request": "https://github.com/bohueilin/Hermes/pull/39",
-  "production_deployment_id_prefix": "9616e773",
-  "prior_production_deployment_id_prefix": "7762e5d6",
-  "deployment_id_note": "Only immutable URL prefixes were observed for these releases; no full deployment UUID is asserted.",
-  "immutable_url": "https://9616e773.fleetlab.pages.dev",
-  "preview_url": "https://008803e4.fleetlab.pages.dev",
-  "preview_deployment_id_prefix": "008803e4",
+  "source_tree": "dac4b8a49d60a6bfe60014c61fd8c66bb197c1e2",
+  "source_branch": "codex/fleetlab-city-first-tap",
+  "source_pull_request": "https://github.com/bohueilin/Hermes/pull/41",
+  "production_deployment_id_prefix": null,
+  "prior_production_deployment_id_prefix": "9616e773",
+  "deployment_id_note": "The production deployment prefix was not supplied for this record. The preview and prior production prefixes were observed; no full deployment UUID is asserted.",
+  "immutable_url": null,
+  "preview_url": "https://64e1dfa8.fleetlab.pages.dev",
+  "preview_deployment_id_prefix": "64e1dfa8",
   "site_rollback": {
-    "deployment_id_prefix": "7762e5d6",
-    "immutable_url": "https://7762e5d6.fleetlab.pages.dev",
-    "source_commit": "3bdb5045e845e75678b4548c3ff8c2a7cf15e2d8",
-    "method": "Owner-operated Cloudflare Pages rollback to the November 15 site.",
+    "deployment_id_prefix": "9616e773",
+    "immutable_url": "https://9616e773.fleetlab.pages.dev",
+    "source_commit": "3343775e62d45bd5aa0554a3036e1439412e0b65",
+    "method": "Owner-operated Cloudflare Pages rollback to the November 16 site.",
     "rehearsal": "NOT_RUN"
   },
   "rollback_note": "rollback is the compatible staged City viewer generation inside this package. Whole-site rollback is site_rollback; neither rollback was rehearsed.",
-  "files_scope": "SMOKE_SUBSET: 128 selected observed paths: the November 2 subset with its City release, City rollback and source-offer paths mapped to this release. The complete 10,186-path stable-site observation is bound by verification.full_readback_sha256.",
-  "capacity_release_sidecar_sha256": "a976e18dbf0387afd3ad7ad98db4174107ae8b03b659c3a80f6c3ed1515bd870",
-  "capacity_release_digest": "cbde47d077e28a668ab9d14f91c452a2d35e28864248c788ff1c6904560834d3",
-  "software_delivery_release_sidecar_sha256": "e28bcc5de836f9da1c2af244958349436234fea0fba28b2e533d8efed1bbfb3d",
-  "software_delivery_release_digest": "24649d73d90dc307c0a4489fc831520280082ba1d705420fb17ab7aa507cdc39",
-  "delivery_order_release_sidecar_sha256": "d6a4a3d6ae10dd337b4e3b700623a5b43023c802555c0b4bdee4ed282c7c2e66",
-  "delivery_order_release_digest": "4396252adfdac942acf1a84eabc9ce162272d5424da7e3150ba7a940cbae9025",
-  "rebalancing_release_sidecar_sha256": "1160112c02a81690e41886c119657b6172981d2c5e3e5ca0fc9a2c990e21c993",
-  "rebalancing_release_digest": "22975a7d5ed6094259ac49da4be569519f030d64dff20361bb591ad8a5114141",
-  "dispatch_release_sidecar_sha256": "f9fa96961e16b8e8541a3579275d8aaa2478b39bcb774d076cab206fca1ff3b6",
-  "dispatch_release_digest": "7d411f4df40570cd0c4203588436a79b664ff61ba71461f085b408daaa8c9d5f",
-  "depot_lab_release_sidecar_sha256": "83e7653937bfc637e380a1f9b67d57de58b7a541e163713ed4f1c3c3edc22100",
-  "depot_lab_release_digest": "2da9ab720cc3a4719ade615553267292b5e77538d3ff0e8c4c7fda101088b21b",
+  "files_scope": "SMOKE_SUBSET: 128 selected observed paths: the November 16 subset with its City release, City rollback and source-offer paths mapped to this release. The complete 10,186-path stable-site observation is bound by verification.full_readback_sha256.",
+  "capacity_release_sidecar_sha256": "8c60c612b9fee6a409dcd4d9b543c40561831f045dcba3a74cf4a6504ccb84cd",
+  "capacity_release_digest": "ca42ccbbc26d656e578c9b19e0f75d3216b3993d374688dac260482c07e7e319",
+  "software_delivery_release_sidecar_sha256": "c33daef04431d0839557f707dc290f28256c6582a47688167499f5f2be7a445b",
+  "software_delivery_release_digest": "8d731aa839b154c2516d1118cb73623a4f18693a2694d7bf2d7967673b56f182",
+  "delivery_order_release_sidecar_sha256": "052cc5ecc32413092784320a375623c525f0b0fca94fbac58105ddeae9869033",
+  "delivery_order_release_digest": "6fc20bf88e3fcf1e9e44828134a65b605ceb647a01a8395fd9e7bfa030af89a1",
+  "rebalancing_release_sidecar_sha256": "f77f6ad3648441b900d7e5e0ba1a8d8098d5cba7c45bface00a9565613118f6d",
+  "rebalancing_release_digest": "bfe8464b54085b8f0af9b6b1d72fcd87f55ccdb5f6cfdfc6c30d2ca17c876254",
+  "dispatch_release_sidecar_sha256": "8f295f87ea0df5100511e46982e3d6b39d5f9a61213011f631c84747abfc7907",
+  "dispatch_release_digest": "e596084295ee6e6886276dd09cbbb3b3def0bc76b6f76238cddcc253164f55f7",
+  "depot_lab_release_sidecar_sha256": "0e81f588496a08a4fee57a680a965f79e4f64a21c55a38bb34dc85c04dd82fa4",
+  "depot_lab_release_digest": "1c4f64542ab19fbc1844b160152d456279b0520a90fa07c495af3de2b2cba9d5",
   "nf04_qualification": "PUBLISHED_CANDIDATE_DEVICE_AND_HUMAN_OPEN",
   "delivery_order_qualification": "PUBLISHED_CANDIDATE_DEVICE_AND_HUMAN_OPEN",
   "rebalancing_qualification": {
@@ -667,22 +646,23 @@
     "reconfirmed_2026_10_24": "The wrapper npm ci output on 2026-10-24 reported 3 vulnerabilities (2 moderate, 1 high), the same counts as the October 23 audit. The individual advisories were not re-identified and no new registry audit log was recorded.",
     "not_reconfirmed_2026_10_27": "The owner ran both uploads outside the agent session; the wrapper install output for this release was not captured, so the uploader audit is not reconfirmed for 2026-10-27.",
     "not_reconfirmed_2026_11_01": "The owner ran both uploads outside the agent session; the wrapper install output for this release was not captured, so the uploader audit is not reconfirmed for 2026-11-01.",
-    "not_reconfirmed_2026_11_02": "The owner ran both uploads outside the agent session; the wrapper install output for this release was not captured, so the uploader audit is not reconfirmed for 2026-11-02."
+    "not_reconfirmed_2026_11_02": "The owner ran both uploads outside the agent session; the wrapper install output for this release was not captured, so the uploader audit is not reconfirmed for 2026-11-02.",
+    "not_reidentified_2026_12_22": "The wrapper npm install output for the December 22 preview upload reported 5 vulnerabilities (2 moderate, 3 high). The advisories were not identified and no registry audit log was recorded."
   },
   "teaching_package": {
     "bytes": 44355,
     "path": "downloads/teaching-package.json",
-    "sha256": "7ceff55ee07769c4ad98d7f232fb6f92b8ae098eee2497ba716f26499aa45f06"
+    "sha256": "8aab0a3167d0840f2171a2a85641230a1e5c49f9fc16dfb0f9277283a226b92c"
   },
   "teaching_source_offer": {
-    "bytes": 1174902,
-    "extracted_sha256": "57f79a24900c06c6efe5b7e599d99e20eddd6ebc599f2e6a01a2b1e80f5f7bcd",
+    "bytes": 1174908,
+    "extracted_sha256": "7111411d8a3a559137eebe07aa74c6e0e0571388fbea042441cdbf1850a6085f",
     "original_inventory_sha256": "9170e6fc653019c477d9af16c2837b3aa5d863b8facd03f5d9e9956e3d0cf1d7",
     "owner": "teaching-original-source-and-tools",
-    "path": "network-flows/sources/48a315336d4d2fd8793173c9dc899638952cafcde192527a2892405073a23c70.json.gz",
-    "sha256": "48a315336d4d2fd8793173c9dc899638952cafcde192527a2892405073a23c70"
+    "path": "network-flows/sources/ab3f0be626e6a2174faf3893b5506f07005f6ffd3591fc52e35d75f2c9971a16.json.gz",
+    "sha256": "ab3f0be626e6a2174faf3893b5506f07005f6ffd3591fc52e35d75f2c9971a16"
   },
-  "non_city_bytes": 16464086,
+  "non_city_bytes": 16464092,
   "integrated_text": {
     "delivery_order_closure_bytes": 282378,
     "depot_closure_bytes": 569086,
